@@ -1,4 +1,9 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Ember Coast Airmail entrypoint: hands in the flight game in game/, its four
+// screenshots, and the judge dossier. The game itself is one offline HTML file;
+// this program only copies it and builds dossier.json with the vendored library.
+const ENTRY_NAME = 'Ember Coast Airmail';
+console.log(`${ENTRY_NAME}: copying game and screenshots, building dossier`);
+
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
